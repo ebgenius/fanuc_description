@@ -48,7 +48,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/base.dae"
+            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/base.glb"
           />
         </geometry>
       </visual>
@@ -79,7 +79,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j1.dae"
+            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j1.glb"
           />
         </geometry>
       </visual>
@@ -110,7 +110,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j2.dae"
+            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j2.glb"
           />
         </geometry>
       </visual>
@@ -141,7 +141,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j3.dae"
+            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j3.glb"
           />
         </geometry>
       </visual>
@@ -172,7 +172,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j4.dae"
+            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j4.glb"
           />
         </geometry>
       </visual>
@@ -203,7 +203,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j5.dae"
+            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j5.glb"
           />
         </geometry>
       </visual>
@@ -234,7 +234,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j6.dae"
+            filename="package://fanuc_lrmate_description/meshes/lrmate200id7c/visual/j6.glb"
           />
         </geometry>
       </visual>

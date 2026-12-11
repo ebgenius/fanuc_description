@@ -61,7 +61,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_crx_description/meshes/crx30ia/visual/base.dae"
+            filename="package://fanuc_crx_description/meshes/crx30ia/visual/base.glb"
           />
         </geometry>
       </visual>
@@ -93,7 +93,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 ${-l_base}" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j1.dae"
+            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j1.glb"
           />
         </geometry>
       </visual>
@@ -125,7 +125,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="-${l_1} 0 ${-l_base}" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j2.dae"
+            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j2.glb"
           />
         </geometry>
       </visual>
@@ -157,7 +157,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="-${l_1} 0 ${-l_base - l_2}" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j3.dae"
+            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j3.glb"
           />
         </geometry>
       </visual>
@@ -189,7 +189,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="${-l_1} 0 ${-l_base - l_2 - l_3}" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j4.dae"
+            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j4.glb"
           />
         </geometry>
       </visual>
@@ -221,7 +221,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="${-l_1 - l_4} 0 ${-l_base - l_2 - l_3}" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j5.dae"
+            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j5.glb"
           />
         </geometry>
       </visual>
@@ -253,7 +253,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="${-l_1 - l_4} ${l_5} ${-l_base - l_2 - l_3}" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j6.dae"
+            filename="package://fanuc_crx_description/meshes/crx30ia/visual/j6.glb"
           />
         </geometry>
       </visual>
