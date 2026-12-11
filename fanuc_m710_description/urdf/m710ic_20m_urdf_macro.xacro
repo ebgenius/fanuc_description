@@ -48,7 +48,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/base.dae"
+            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/base.glb"
           />
         </geometry>
       </visual>
@@ -79,7 +79,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j1.dae"
+            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j1.glb"
           />
         </geometry>
       </visual>
@@ -110,7 +110,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j2.dae"
+            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j2.glb"
           />
         </geometry>
       </visual>
@@ -141,7 +141,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j3.dae"
+            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j3.glb"
           />
         </geometry>
       </visual>
@@ -172,7 +172,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j4.dae"
+            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j4.glb"
           />
         </geometry>
       </visual>
@@ -203,7 +203,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j5.dae"
+            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j5.glb"
           />
         </geometry>
       </visual>
@@ -234,7 +234,7 @@ SPDX-License-Identifier: Apache-2.0
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j6.dae"
+            filename="package://fanuc_m710_description/meshes/m710ic_20m/visual/j6.glb"
           />
         </geometry>
       </visual>
