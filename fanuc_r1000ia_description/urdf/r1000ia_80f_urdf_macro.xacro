@@ -363,6 +363,14 @@ SPDX-License-Identifier: Apache-2.0
       <child link="${prefix}fanuc_flange" />
     </joint>
 
+    <!-- Tool mounting face: the bolt circle on the outer face of J6_link's mesh, 15 mm past fanuc_flange -->
+    <link name="${prefix}tool0" />
+    <joint name="${prefix}fanuc_flange-tool0" type="fixed">
+      <origin xyz="0 0 0.015" rpy="0 0 0" />
+      <parent link="${prefix}fanuc_flange" />
+      <child link="${prefix}tool0" />
+    </joint>
+
     <!-- Attach to parent -->
     <joint name="${prefix}base_joint" type="fixed">
       <xacro:insert_block name="origin" />
